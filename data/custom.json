@@ -1,0 +1,220 @@
+{
+ "_doc": "Hand-made features (local metres: x east, z south). Used by terrain.py (terrain edits) and the game (src/custom.js).",
+ "riverNames": [
+  "Svrljiški Timok"
+ ],
+ "levee": {
+  "bed": -2.3,
+  "bankTop": -0.3,
+  "crest": 1.7,
+  "dWater": 4.5,
+  "dBank": 9,
+  "dBerm": 13,
+  "dCrestIn": 16.5,
+  "dCrestOut": 19,
+  "dOut": 23.5,
+  "blend": 30
+ },
+ "busStation": {
+  "lot": [
+   [
+    186.0,
+    -328.8
+   ],
+   [
+    212.5,
+    -319.4
+   ],
+   [
+    232.5,
+    -312.2
+   ],
+   [
+    250.1,
+    -305.2
+   ],
+   [
+    252,
+    -282
+   ],
+   [
+    238,
+    -270
+   ],
+   [
+    205,
+    -274
+   ],
+   [
+    187,
+    -292
+   ]
+  ],
+  "dropBelowStreet": 2.6,
+  "stairs": {
+   "top": [
+    181.5,
+    -305
+   ],
+   "bottom": [
+    188.8,
+    -305
+   ],
+   "width": 2.2
+  },
+  "shelters": [
+   [
+    [
+     222,
+     -300
+    ],
+    [
+     236,
+     -300
+    ]
+   ],
+   [
+    [
+     222,
+     -288
+    ],
+    [
+     236,
+     -288
+    ]
+   ]
+  ],
+  "street": "Omladinska",
+  "ramp": [
+   6,
+   24
+  ],
+  "_note": "Lot ~2.6 m below the Radetova parking strip (stairs + retaining wall on the west), rising gently to Omladinska grade on the north (low railing on a grass verge, open to the street at the east end)."
+ },
+ "willows": [
+  [
+   247,
+   -276,
+   1.35
+  ],
+  [
+   213,
+   -275,
+   1.0
+  ]
+ ],
+ "school": {
+  "fence": [
+   [
+    168.5,
+    -456
+   ],
+   [
+    167.5,
+    -420
+   ],
+   [
+    167.0,
+    -384
+   ]
+  ],
+  "gate": [
+   [
+    168.3,
+    -450
+   ],
+   [
+    168.1,
+    -446
+   ]
+  ],
+  "coniferZone": [
+   [
+    120,
+    -460
+   ],
+   [
+    168,
+    -460
+   ],
+   [
+    168,
+    -378
+   ],
+   [
+    120,
+    -378
+   ]
+  ]
+ },
+ "pool": {
+  "_doc": "Bazen u SC Pastirište: veliki bazen = OSM way 907328548 (baked into data.pools), dečiji okrugli bazen, popločan plato, ograda, suncobrani, ležaljke",
+  "deck": [
+   [
+    -247,
+    -397
+   ],
+   [
+    -186,
+    -398
+   ],
+   [
+    -163,
+    -378
+   ],
+   [
+    -158,
+    -346
+   ],
+   [
+    -176,
+    -334
+   ],
+   [
+    -222,
+    -334
+   ],
+   [
+    -247,
+    -350
+   ]
+  ],
+  "kids": {
+   "c": [
+    -178,
+    -356
+   ],
+   "r": 7
+  },
+  "gazebo": [
+   -222,
+   -371
+  ],
+  "umbrellas": [
+   [
+    -235,
+    -385
+   ],
+   [
+    -230,
+    -345
+   ],
+   [
+    -205,
+    -388
+   ],
+   [
+    -170,
+    -385
+   ],
+   [
+    -165,
+    -350
+   ],
+   [
+    -240,
+    -362
+   ]
+  ]
+ }
+}

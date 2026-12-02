@@ -1,0 +1,68 @@
+Svrljig Auto Theft - in-car radio music credits
+================================================
+
+All tracks were downloaded from the sources below and re-encoded for the game
+(mono, 64 kbps MP3, 44.1 kHz, loudness-normalized; "Pumpin" also trimmed to 4:00
+with a 3 s fade-out). These modified files are distributed under the same license
+as the original track. No endorsement by the artists is implied.
+
+Radio Bubamara 1 (narodna / Balkan folk)   -> radio/bubamara1/
+-----------------------------------------------------------------
+1. "Horo Se Igrae" - Kali Deryav (album "Kali Deryav")
+   File:    bubamara1/kali-deryav-horo-se-igrae.mp3
+   Source:  https://archive.org/details/KaliDeryav
+   License: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0/
+
+2. "Što se bore misli moje" - Obrad Đurin (Djurin), tenor, with King's Orchestra,
+   cond. Edward T. King (Victor, recorded 1917-08-15, matrix B-20514/3)
+   File:    bubamara1/obrad-djurin-sto-se-bore-misli-moje.mp3
+   Source:  https://archive.org/details/loc-jukebox-25225-to-se-bore-misli-mo-e
+            (Library of Congress National Jukebox, https://www.loc.gov/item/jukebox-25225/)
+   License: Public domain (published 1917; US Music Modernization Act)
+            - https://creativecommons.org/publicdomain/mark/1.0/
+
+3. "Oj javore i kolo" - Muzička družina Cicvarić (recording from 1904)
+   File:    bubamara1/cicvarici-oj-javore-i-kolo.mp3
+   Source:  https://commons.wikimedia.org/wiki/File:Oj_javore_i_kolo_-_Cicvarici.ogg
+   License: Public domain (as marked on Wikimedia Commons)
+            - https://creativecommons.org/publicdomain/mark/1.0/
+
+Radio Bubamara 2 (punk)   -> radio/bubamara2/
+-------------------------------------------------
+4. "Teenager" - The Crypts! (album "No Life After Crypts")
+   File:    bubamara2/the-crypts-teenager.mp3
+   Source:  https://archive.org/details/NoLifeAfterCrypts_201504
+   License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+5. "One Eyed Ghost" - The Crypts! (album "It's A Gosh Darn Crypts Party!")
+   File:    bubamara2/the-crypts-one-eyed-ghost.mp3
+   Source:  https://archive.org/details/ItsAGoshDarnCryptsParty
+   License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+6. "Punktrefaction" - Chubby Mosh (David Fau Casquel, Javier Ribes)
+   (album "Chubby Mosh - Homónimo")
+   File:    bubamara2/chubby-mosh-punktrefaction.mp3
+   Source:  https://archive.org/details/chubbymoshhomonimo
+   License: CC BY 3.0 - https://creativecommons.org/licenses/by/3.0/
+
+Radio Svrljig (techno + hip-hop instrumentals)   -> radio/svrljig/
+---------------------------------------------------------------------
+7. "Pumpin" - Techno G (album "Thunder Doom")
+   File:    svrljig/techno-g-pumpin.mp3   (trimmed to 4:00 with fade-out)
+   Source:  https://freemusicarchive.org/music/Techno_G/Thunder_Doom/05_-_Techno_G_-_Pumpin/
+   License: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0/
+
+8. "Bap Boom" - Ketsa (album "The Unveiling")
+   File:    svrljig/ketsa-bap-boom.mp3
+   Source:  https://freemusicarchive.org/music/Ketsa/the-unveiling/bap-boom/
+   License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+9. "ONLY HUMAN" - HoliznaCC0 (album "Phonk Aura Farming")
+   File:    svrljig/holizna-only-human.mp3
+   Source:  https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/only-human/
+   License: CC0 1.0 - https://creativecommons.org/publicdomain/zero/1.0/
+
+10. "Memory Cache Reset" - Aldous Ichnite (album "Echoes in the Code")
+   File:    svrljig/aldous-ichnite-memory-cache-reset.mp3
+   Source:  https://freemusicarchive.org/music/aldous-ichnite/echoes-in-the-code/memory-cache-reset/
+   License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/

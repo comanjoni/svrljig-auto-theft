@@ -1,0 +1,38 @@
+{
+  "name": "svrljig-auto-theft",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The whole town of Svrljig, Serbia, street by street, as an open-world browser game (Three.js + Rapier).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "bake": "node scripts/bake.mjs"
+  },
+  "keywords": [
+    "game",
+    "open-world",
+    "browser-game",
+    "threejs",
+    "rapier",
+    "openstreetmap",
+    "svrljig",
+    "serbia"
+  ],
+  "author": "Aleksandar Bogdanović",
+  "license": "MIT",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "d3-delaunay": "^6.0.4",
+    "vite": "^8.3.4"
+  },
+  "type": "module",
+  "homepage": "https://svrljig-auto-theft.comanjoni.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/comanjoni/svrljig-auto-theft.git"
+  }
+}

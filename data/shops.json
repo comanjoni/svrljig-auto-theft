@@ -1,0 +1,3394 @@
+{
+ "1148665631": {
+  "id": 1148665631,
+  "ok": true,
+  "units": [
+   {
+    "kind": "electronics",
+    "x": [
+     0.0,
+     0.33
+    ],
+    "name": "Elektronika",
+    "sign": {
+     "text": "ELEKTRONIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "hair",
+    "x": [
+     0.33,
+     0.67
+    ],
+    "name": "Frizerski salon",
+    "sign": {
+     "text": "FRIZERSKI SALON",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "hardware",
+    "x": [
+     0.67,
+     1.0
+    ],
+    "name": "Gvožđara"
+   }
+  ]
+ },
+ "1148665661": {
+  "id": 1148665661,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "438313602": {
+  "id": 438313602,
+  "ok": true,
+  "units": [
+   {
+    "kind": "fuel",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Benzinska pumpa",
+    "sign": {
+     "text": "BENZINSKA PUMPA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "864552483": {
+  "id": 864552483,
+  "ok": true,
+  "units": [
+   {
+    "kind": "fuel",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Benzinska pumpa",
+    "sign": {
+     "text": "BENZINSKA PUMPA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1218881666": {
+  "id": 1218881666,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Auto centar",
+    "sign": {
+     "text": "AUTO CENTAR",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "carservice",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665719": {
+  "id": 1148665719,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Advokat",
+    "sign": {
+     "text": "ADVOKAT",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "other",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Električar",
+    "sign": {
+     "text": "ELEKTRIČAR",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665730": {
+  "id": 1148665730,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     0.33
+    ],
+    "name": "Advokat",
+    "sign": {
+     "text": "ADVOKAT",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "pizza",
+    "x": [
+     0.33,
+     0.67
+    ],
+    "name": "Picerija",
+    "sign": {
+     "text": "PICERIJA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "hardware",
+    "x": [
+     0.67,
+     1.0
+    ],
+    "name": "Gvožđara"
+   }
+  ]
+ },
+ "1149392050": {
+  "id": 1149392050,
+  "ok": true,
+  "units": [
+   {
+    "kind": "gym",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Teretana",
+    "sign": {
+     "text": "TERETANA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202373553": {
+  "id": 1202373553,
+  "ok": true,
+  "units": [
+   {
+    "kind": "pharmacy",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Apoteka",
+    "sign": {
+     "text": "APOTEKA",
+     "bg": "#2e9a4a",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665666": {
+  "id": 1148665666,
+  "ok": true,
+  "units": [
+   {
+    "kind": "pharmacy",
+    "x": [
+     0.0,
+     0.33
+    ],
+    "name": "Apoteka",
+    "sign": {
+     "text": "APOTEKA",
+     "bg": "#2e9a4a",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "betting",
+    "x": [
+     0.33,
+     0.67
+    ],
+    "name": "Kladionica",
+    "sign": {
+     "text": "KLADIONICA",
+     "bg": "#d42020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "insurance",
+    "x": [
+     0.67,
+     1.0
+    ],
+    "name": "Osiguranje",
+    "sign": {
+     "text": "OSIGURANJE",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213890987": {
+  "id": 1213890987,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213891002": {
+  "id": 1213891002,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213890993": {
+  "id": 1213890993,
+  "ok": true,
+  "units": [
+   {
+    "kind": "tyres",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Vulkanizer",
+    "sign": {
+     "text": "VULKANIZER",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391064": {
+  "id": 1149391064,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202500853": {
+  "id": 1202500853,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149285926": {
+  "id": 1149285926,
+  "ok": true,
+  "units": [
+   {
+    "kind": "tyres",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Vulkanizer",
+    "sign": {
+     "text": "VULKANIZER",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202502408": {
+  "id": 1202502408,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "420247545": {
+  "id": 420247545,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Autobuska stanica",
+    "sign": {
+     "text": "AUTOBUSKA STANICA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1413938337": {
+  "id": 1413938337,
+  "ok": true,
+  "units": [
+   {
+    "kind": "betting",
+    "x": [
+     0.0,
+     0.33
+    ],
+    "name": "Kladionica",
+    "sign": {
+     "text": "KLADIONICA",
+     "bg": "#d42020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "clothes",
+    "x": [
+     0.33,
+     0.67
+    ],
+    "name": "Butik",
+    "sign": {
+     "text": "BUTIK",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "market",
+    "x": [
+     0.67,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1148665736": {
+  "id": 1148665736,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bank",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Banka",
+    "sign": {
+     "text": "BANKA",
+     "bg": "#1f4e8c",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665711": {
+  "id": 1148665711,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Servis bicikala",
+    "sign": {
+     "text": "SERVIS BICIKALA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "clothes",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Butik",
+    "sign": {
+     "text": "BUTIK",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665712": {
+  "id": 1148665712,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Servis bicikala",
+    "sign": {
+     "text": "SERVIS BICIKALA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "clothes",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Butik",
+    "sign": {
+     "text": "BUTIK",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "923302039": {
+  "id": 923302039,
+  "ok": true,
+  "units": [
+   {
+    "kind": "clothes",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Butik",
+    "sign": {
+     "text": "BUTIK",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1218882825": {
+  "id": 1218882825,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1414015645": {
+  "id": 1414015645,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391141": {
+  "id": 1149391141,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Foto studio",
+    "sign": {
+     "text": "FOTO STUDIO",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149392091": {
+  "id": 1149392091,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Gvožđara",
+    "sign": {
+     "text": "GVOŽĐARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391097": {
+  "id": 1149391097,
+  "ok": true,
+  "units": [
+   {
+    "kind": "flowers",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Cvećara",
+    "sign": {
+     "text": "CVEĆARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "funeral",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Pogrebno preduzeće",
+    "sign": {
+     "text": "POGREBNO PREDUZEĆE",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213891013": {
+  "id": 1213891013,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis",
+    "sign": {
+     "text": "AUTO SERVIS",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "907714217": {
+  "id": 907714217,
+  "ok": true,
+  "units": [
+   {
+    "kind": "supermarket",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Supermarket",
+    "sign": {
+     "text": "SUPERMARKET",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665709": {
+  "id": 1148665709,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665710": {
+  "id": 1148665710,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "bakery",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Pekara",
+    "sign": {
+     "text": "PEKARA",
+     "bg": "#c8862e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202373510": {
+  "id": 1202373510,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Sedlarska radnja",
+    "sign": {
+     "text": "SEDLARSKA RADNJA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "shoes",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Obuća",
+    "sign": {
+     "text": "OBUĆA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1414612503": {
+  "id": 1414612503,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Gvožđara",
+    "sign": {
+     "text": "GVOŽĐARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665687": {
+  "id": 1148665687,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Gvožđara",
+    "sign": {
+     "text": "GVOŽĐARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665662": {
+  "id": 1148665662,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Gvožđara",
+    "sign": {
+     "text": "GVOŽĐARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202379627": {
+  "id": 1202379627,
+  "ok": true,
+  "units": [
+   {
+    "kind": "fastfood",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Brza hrana",
+    "sign": {
+     "text": "BRZA HRANA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "market",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1202373546": {
+  "id": 1202373546,
+  "ok": true,
+  "units": [
+   {
+    "kind": "furniture",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Nameštaj",
+    "sign": {
+     "text": "NAMEŠTAJ",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391063": {
+  "id": 1149391063,
+  "ok": true,
+  "units": [
+   {
+    "kind": "pizza",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Picerija",
+    "sign": {
+     "text": "PICERIJA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202379624": {
+  "id": 1202379624,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1536517795": {
+  "id": 1536517795,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bar",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Bar",
+    "sign": {
+     "text": "BAR",
+     "bg": "#202020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213890195": {
+  "id": 1213890195,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213891797": {
+  "id": 1213891797,
+  "ok": true,
+  "units": [
+   {
+    "kind": "supermarket",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Supermarket",
+    "sign": {
+     "text": "SUPERMARKET",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665660": {
+  "id": 1148665660,
+  "ok": true,
+  "units": [
+   {
+    "kind": "kafana",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafana",
+    "sign": {
+     "text": "KAFANA",
+     "bg": "#6a3a1e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202376919": {
+  "id": 1202376919,
+  "ok": true,
+  "units": [
+   {
+    "kind": "restaurant",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Restoran",
+    "sign": {
+     "text": "RESTORAN",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665652": {
+  "id": 1148665652,
+  "ok": true,
+  "units": [
+   {
+    "kind": "kafana",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafana",
+    "sign": {
+     "text": "KAFANA",
+     "bg": "#6a3a1e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202373511": {
+  "id": 1202373511,
+  "ok": true,
+  "units": [
+   {
+    "kind": "betting",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kladionica",
+    "sign": {
+     "text": "KLADIONICA",
+     "bg": "#d42020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665717": {
+  "id": 1148665717,
+  "ok": true,
+  "units": [
+   {
+    "kind": "health",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Ordinacija",
+    "sign": {
+     "text": "ORDINACIJA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213890196": {
+  "id": 1213890196,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1211693532": {
+  "id": 1211693532,
+  "ok": true,
+  "units": [
+   {
+    "kind": "butcher",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Mesara",
+    "sign": {
+     "text": "MESARA",
+     "bg": "#a82a2a",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665686": {
+  "id": 1148665686,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665746": {
+  "id": 1148665746,
+  "ok": true,
+  "units": [
+   {
+    "kind": "dentist",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Stomatolog",
+    "sign": {
+     "text": "STOMATOLOG",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202379633": {
+  "id": 1202379633,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Gvožđara",
+    "sign": {
+     "text": "GVOŽĐARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "market",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665744": {
+  "id": 1148665744,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bank",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Banka",
+    "sign": {
+     "text": "BANKA",
+     "bg": "#1f4e8c",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391136": {
+  "id": 1149391136,
+  "ok": true,
+  "units": [
+   {
+    "kind": "flowers",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Cvećara",
+    "sign": {
+     "text": "CVEĆARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391096": {
+  "id": 1149391096,
+  "ok": true,
+  "units": [
+   {
+    "kind": "restaurant",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Restoran",
+    "sign": {
+     "text": "RESTORAN",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665742": {
+  "id": 1148665742,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bakery",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pekara",
+    "sign": {
+     "text": "PEKARA",
+     "bg": "#c8862e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1420426137": {
+  "id": 1420426137,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Perionica",
+    "sign": {
+     "text": "PERIONICA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665674": {
+  "id": 1148665674,
+  "ok": true,
+  "units": [
+   {
+    "kind": "police",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Policija",
+    "sign": {
+     "text": "POLICIJA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213890989": {
+  "id": 1213890989,
+  "ok": true,
+  "units": [
+   {
+    "kind": "tyres",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Vulkanizer",
+    "sign": {
+     "text": "VULKANIZER",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665718": {
+  "id": 1148665718,
+  "ok": true,
+  "units": [
+   {
+    "kind": "cafe",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafić",
+    "sign": {
+     "text": "KAFIĆ",
+     "bg": "#3a2a20",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1536523805": {
+  "id": 1536523805,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202379634": {
+  "id": 1202379634,
+  "ok": true,
+  "units": [
+   {
+    "kind": "cafe",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafić",
+    "sign": {
+     "text": "KAFIĆ",
+     "bg": "#3a2a20",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213890990": {
+  "id": 1213890990,
+  "ok": true,
+  "units": [
+   {
+    "kind": "tyres",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Vulkanizer",
+    "sign": {
+     "text": "VULKANIZER",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665627": {
+  "id": 1148665627,
+  "ok": true,
+  "units": [
+   {
+    "kind": "clothes",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Butik",
+    "sign": {
+     "text": "BUTIK",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "electronics",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Elektronika",
+    "sign": {
+     "text": "ELEKTRONIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665681": {
+  "id": 1148665681,
+  "ok": true,
+  "units": [
+   {
+    "kind": "clothes",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Butik",
+    "sign": {
+     "text": "BUTIK",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "clothes",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Butik"
+   }
+  ]
+ },
+ "1420426156": {
+  "id": 1420426156,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391079": {
+  "id": 1149391079,
+  "ok": true,
+  "units": [
+   {
+    "kind": "butcher",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Mesara",
+    "sign": {
+     "text": "MESARA",
+     "bg": "#a82a2a",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "pharmacy",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Apoteka",
+    "sign": {
+     "text": "APOTEKA",
+     "bg": "#2e9a4a",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391078": {
+  "id": 1149391078,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Gvožđara",
+    "sign": {
+     "text": "GVOŽĐARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202379626": {
+  "id": 1202379626,
+  "ok": true,
+  "units": [
+   {
+    "kind": "dentist",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Stomatolog",
+    "sign": {
+     "text": "STOMATOLOG",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665743": {
+  "id": 1148665743,
+  "ok": true,
+  "units": [
+   {
+    "kind": "dentist",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Stomatolog",
+    "sign": {
+     "text": "STOMATOLOG",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202379625": {
+  "id": 1202379625,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202380689": {
+  "id": 1202380689,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391129": {
+  "id": 1149391129,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Gvožđara",
+    "sign": {
+     "text": "GVOŽĐARA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213891736": {
+  "id": 1213891736,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1537694157": {
+  "id": 1537694157,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202374967": {
+  "id": 1202374967,
+  "ok": true,
+  "units": [
+   {
+    "kind": "kafana",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafana",
+    "sign": {
+     "text": "KAFANA",
+     "bg": "#6a3a1e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202379635": {
+  "id": 1202379635,
+  "ok": true,
+  "units": [
+   {
+    "kind": "tyres",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Vulkanizer",
+    "sign": {
+     "text": "VULKANIZER",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "864552482": {
+  "id": 864552482,
+  "ok": true,
+  "units": [
+   {
+    "kind": "fuel",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Benzinska pumpa",
+    "sign": {
+     "text": "BENZINSKA PUMPA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "cafe",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Kafić"
+   }
+  ]
+ },
+ "1202373549": {
+  "id": 1202373549,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665685": {
+  "id": 1148665685,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     0.33
+    ],
+    "name": "Auto delovi",
+    "sign": {
+     "text": "AUTO DELOVI",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "other",
+    "x": [
+     0.33,
+     0.67
+    ],
+    "name": "Lovačko udruženje",
+    "sign": {
+     "text": "LOVAČKO UDRUŽENJE",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   },
+   {
+    "kind": "hair",
+    "x": [
+     0.67,
+     1.0
+    ],
+    "name": "Frizerski salon",
+    "sign": {
+     "text": "FRIZERSKI SALON",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202373545": {
+  "id": 1202373545,
+  "ok": true,
+  "units": [
+   {
+    "kind": "gym",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Teretana",
+    "sign": {
+     "text": "TERETANA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149392094": {
+  "id": 1149392094,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202380694": {
+  "id": 1202380694,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665653": {
+  "id": 1148665653,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hair",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Frizerski salon",
+    "sign": {
+     "text": "FRIZERSKI SALON",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1420419834": {
+  "id": 1420419834,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Radionica",
+    "sign": {
+     "text": "RADIONICA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202502407": {
+  "id": 1202502407,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto delovi",
+    "sign": {
+     "text": "AUTO DELOVI",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665738": {
+  "id": 1148665738,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bank",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Banka",
+    "sign": {
+     "text": "BANKA",
+     "bg": "#1f4e8c",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1536523845": {
+  "id": 1536523845,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1218882819": {
+  "id": 1218882819,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market",
+    "sign": {
+     "text": "MARKET",
+     "bg": "#c02020",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391076": {
+  "id": 1149391076,
+  "ok": true,
+  "units": [
+   {
+    "kind": "kafana",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafana",
+    "sign": {
+     "text": "KAFANA",
+     "bg": "#6a3a1e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391077": {
+  "id": 1149391077,
+  "ok": true,
+  "units": [
+   {
+    "kind": "kafana",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafana",
+    "sign": {
+     "text": "KAFANA",
+     "bg": "#6a3a1e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391103": {
+  "id": 1149391103,
+  "ok": true,
+  "units": [
+   {
+    "kind": "funeral",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pogrebno preduzeće",
+    "sign": {
+     "text": "POGREBNO PREDUZEĆE",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1084004962": {
+  "id": 1084004962,
+  "ok": true,
+  "units": [
+   {
+    "kind": "fuel",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Benzinska pumpa",
+    "sign": {
+     "text": "BENZINSKA PUMPA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1420715237": {
+  "id": 1420715237,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bakery",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pekara",
+    "sign": {
+     "text": "PEKARA",
+     "bg": "#c8862e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1420715238": {
+  "id": 1420715238,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bakery",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pekara",
+    "sign": {
+     "text": "PEKARA",
+     "bg": "#c8862e",
+     "fg": "#ffffff",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391080": {
+  "id": 1149391080,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665667": {
+  "id": 1148665667,
+  "ok": true,
+  "units": [
+   {
+    "kind": "electronics",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Elektronika",
+    "sign": {
+     "text": "ELEKTRONIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665637": {
+  "id": 1148665637,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Izložba",
+    "sign": {
+     "text": "IZLOŽBA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202374926": {
+  "id": 1202374926,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka",
+    "sign": {
+     "text": "POLJOAPOTEKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1148665728": {
+  "id": 1148665728,
+  "ok": true,
+  "units": [
+   {
+    "kind": "cafe",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafić"
+   }
+  ]
+ },
+ "1148665727": {
+  "id": 1148665727,
+  "ok": true,
+  "units": [
+   {
+    "kind": "cafe",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafić"
+   }
+  ]
+ },
+ "1536518424": {
+  "id": 1536518424,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis"
+   }
+  ]
+ },
+ "1213890986": {
+  "id": 1213890986,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis"
+   }
+  ]
+ },
+ "1202379640": {
+  "id": 1202379640,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto servis"
+   }
+  ]
+ },
+ "1148665745": {
+  "id": 1148665745,
+  "ok": true,
+  "units": [
+   {
+    "kind": "clothes",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Butik"
+   },
+   {
+    "kind": "clothes",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Butik"
+   }
+  ]
+ },
+ "1148665720": {
+  "id": 1148665720,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hair",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Frizerski salon"
+   }
+  ]
+ },
+ "1149391110": {
+  "id": 1149391110,
+  "ok": true,
+  "units": [
+   {
+    "kind": "culture",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kulturni centar"
+   }
+  ]
+ },
+ "1202379704": {
+  "id": 1202379704,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Turistička agencija"
+   }
+  ]
+ },
+ "1148665714": {
+  "id": 1148665714,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "907711922": {
+  "id": 907711922,
+  "ok": true,
+  "units": [
+   {
+    "kind": "health",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Dom zdravlja"
+   }
+  ]
+ },
+ "1202373550": {
+  "id": 1202373550,
+  "ok": true,
+  "units": [
+   {
+    "kind": "kafana",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafana"
+   }
+  ]
+ },
+ "1149391137": {
+  "id": 1149391137,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hair",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Frizerski salon"
+   }
+  ]
+ },
+ "438305525": {
+  "id": 438305525,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Komunalno preduzeće"
+   }
+  ]
+ },
+ "1202379623": {
+  "id": 1202379623,
+  "ok": true,
+  "units": [
+   {
+    "kind": "restaurant",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Restoran"
+   }
+  ]
+ },
+ "1149391109": {
+  "id": 1149391109,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Gvožđara"
+   }
+  ]
+ },
+ "1148665722": {
+  "id": 1148665722,
+  "ok": true,
+  "units": [
+   {
+    "kind": "health",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Ordinacija"
+   }
+  ]
+ },
+ "1420418847": {
+  "id": 1420418847,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Limarska radionica"
+   }
+  ]
+ },
+ "1536517781": {
+  "id": 1536517781,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1202373548": {
+  "id": 1202373548,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1149391095": {
+  "id": 1149391095,
+  "ok": true,
+  "units": [
+   {
+    "kind": "clothes",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Butik"
+   }
+  ]
+ },
+ "1202373554": {
+  "id": 1202373554,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bakery",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pekara"
+   }
+  ]
+ },
+ "1211693539": {
+  "id": 1211693539,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1202379619": {
+  "id": 1202379619,
+  "ok": true,
+  "units": [
+   {
+    "kind": "school",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Škola"
+   }
+  ]
+ },
+ "1536523806": {
+  "id": 1536523806,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "907319177": {
+  "id": 907319177,
+  "ok": true,
+  "units": [
+   {
+    "kind": "school",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Škola"
+   }
+  ]
+ },
+ "1148665708": {
+  "id": 1148665708,
+  "ok": true,
+  "units": [
+   {
+    "kind": "dentist",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Stomatolog"
+   }
+  ]
+ },
+ "1252109135": {
+  "id": 1252109135,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka"
+   }
+  ]
+ },
+ "1202373577": {
+  "id": 1202373577,
+  "ok": true,
+  "units": [
+   {
+    "kind": "agro",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Poljoapoteka"
+   }
+  ]
+ },
+ "1149391150": {
+  "id": 1149391150,
+  "ok": true,
+  "units": [
+   {
+    "kind": "carservice",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Auto delovi"
+   }
+  ]
+ },
+ "1202376359": {
+  "id": 1202376359,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bar",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Bar"
+   }
+  ]
+ },
+ "1211693530": {
+  "id": 1211693530,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bar",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Bar"
+   }
+  ]
+ },
+ "1211693533": {
+  "id": 1211693533,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pića"
+   }
+  ]
+ },
+ "1420426161": {
+  "id": 1420426161,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pića"
+   }
+  ]
+ },
+ "1420426163": {
+  "id": 1420426163,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pića"
+   }
+  ]
+ },
+ "1148665749": {
+  "id": 1148665749,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1148665734": {
+  "id": 1148665734,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     0.5
+    ],
+    "name": "Gvožđara"
+   },
+   {
+    "kind": "other",
+    "x": [
+     0.5,
+     1.0
+    ],
+    "name": "Kućna hemija"
+   }
+  ]
+ },
+ "1202376898": {
+  "id": 1202376898,
+  "ok": true,
+  "units": [
+   {
+    "kind": "kiosk",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kiosk"
+   }
+  ]
+ },
+ "1202375534": {
+  "id": 1202375534,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1202376411": {
+  "id": 1202376411,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1202501723": {
+  "id": 1202501723,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1288135249": {
+  "id": 1288135249,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Radionica"
+   }
+  ]
+ },
+ "1420429628": {
+  "id": 1420429628,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1420715259": {
+  "id": 1420715259,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1148665657": {
+  "id": 1148665657,
+  "ok": true,
+  "units": [
+   {
+    "kind": "shoes",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Obuća"
+   }
+  ]
+ },
+ "1420427389": {
+  "id": 1420427389,
+  "ok": true,
+  "units": [
+   {
+    "kind": "market",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Market"
+   }
+  ]
+ },
+ "1420425432": {
+  "id": 1420425432,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "PVC stolarija"
+   }
+  ]
+ },
+ "1420425433": {
+  "id": 1420425433,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "PVC stolarija"
+   }
+  ]
+ },
+ "1420419836": {
+  "id": 1420419836,
+  "ok": true,
+  "units": [
+   {
+    "kind": "hardware",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Gvožđara"
+   }
+  ]
+ },
+ "1202376330": {
+  "id": 1202376330,
+  "ok": true,
+  "units": [
+   {
+    "kind": "cafe",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Kafić"
+   }
+  ]
+ },
+ "420247547": {
+  "id": 420247547,
+  "ok": true,
+  "units": [
+   {
+    "kind": "school",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Škola"
+   }
+  ]
+ },
+ "1148665640": {
+  "id": 1148665640,
+  "ok": true,
+  "units": [
+   {
+    "kind": "bakery",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Pekara"
+   }
+  ]
+ },
+ "1213892422": {
+  "id": 1213892422,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Opština"
+   }
+  ]
+ },
+ "1420426131": {
+  "id": 1420426131,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Perionica",
+    "sign": {
+     "text": "PERIONICA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "923302043": {
+  "id": 923302043,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika",
+    "sign": {
+     "text": "FABRIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1213891001": {
+  "id": 1213891001,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika",
+    "sign": {
+     "text": "FABRIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1420699844": {
+  "id": 1420699844,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika",
+    "sign": {
+     "text": "FABRIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1420699845": {
+  "id": 1420699845,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika",
+    "sign": {
+     "text": "FABRIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391114": {
+  "id": 1149391114,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika",
+    "sign": {
+     "text": "FABRIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1149391116": {
+  "id": 1149391116,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika",
+    "sign": {
+     "text": "FABRIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202373515": {
+  "id": 1202373515,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika",
+    "sign": {
+     "text": "FABRIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202373559": {
+  "id": 1202373559,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika",
+    "sign": {
+     "text": "FABRIKA",
+     "bg": "#f2f2ee",
+     "fg": "#222222",
+     "type": "board",
+     "where": "fascia"
+    }
+   }
+  ]
+ },
+ "1202374980": {
+  "id": 1202374980,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika"
+   }
+  ]
+ },
+ "1202373562": {
+  "id": 1202373562,
+  "ok": true,
+  "units": [
+   {
+    "kind": "office",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika"
+   }
+  ]
+ },
+ "1420699846": {
+  "id": 1420699846,
+  "ok": true,
+  "units": [
+   {
+    "kind": "other",
+    "x": [
+     0.0,
+     1.0
+    ],
+    "name": "Fabrika"
+   }
+  ]
+ }
+}

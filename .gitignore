@@ -1,0 +1,7 @@
+node_modules
+dist
+.playwright-cli
+data/dem/
+
+.notes.local.md
+data/s2/

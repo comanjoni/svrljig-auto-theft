@@ -1,0 +1,12 @@
+Character models by Quaternius (quaternius.com), CC0 1.0 (public domain), downloaded from poly.pizza.
+Recombined, recoloured and optimised; extras (afro, long hair, cap, glasses) are added in src/characters.js.
+- Punk (Ultimate Modular Men) — https://poly.pizza/m/BTALZymknF
+- Beach Character — https://poly.pizza/m/DojKLcO34E
+- Adventurer — https://poly.pizza/m/5EGWBMpuXq
+- Hoodie Character — https://poly.pizza/m/gKLBoRsyKe
+- Casual Character — https://poly.pizza/m/kZ3DmIoGip
+- Business Man — https://poly.pizza/m/JFrLIKqvCH
+- Woman in Dress — https://poly.pizza/m/zMyPlQXBzq
+- Woman Casual — https://poly.pizza/m/jpKRgGDxhk
+- Man — https://poly.pizza/m/HMnuH5geEG
+- Man — https://poly.pizza/m/fjHyMd5Wxw

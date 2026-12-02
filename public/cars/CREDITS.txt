@@ -1,0 +1,23 @@
+Car models from Sketchfab, each under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+Changes made for the game (the modified files are distributed under the same licence):
+- <name>.glb: scenery that came with the download removed (turntables, backdrops, ground planes), meshes and
+  textures optimised with gltf-transform, transparent body materials made opaque; some bodies repainted
+- <name>_mid.glb: the same model without its interior, simplified (mid-distance level of detail)
+- <name>_lo.glb, <name>_lo2.glb: interior removed, textures baked into vertex colours, heavily simplified
+  (far-distance levels of detail)
+No endorsement by the authors is implied.
+
+Models:
+- "Yugo Koral 45" by Tomislav Tomljenović — CC BY 4.0 — https://sketchfab.com/3d-models/yugo-koral-45-f5d14e34c9064b49b943e0c4a3add6ca
+- "Zastava 101 (Stojadin)" by Tomislav Tomljenović — CC BY 4.0 — https://sketchfab.com/3d-models/zastava-101-stojadin-52c885cfc52a4ac1acb14f84a3feacfa
+- "Fiat Nuova 500F" by freeReef — CC BY 4.0 — https://sketchfab.com/3d-models/fiat-nuova-500f-0d1548037b7641f2b8fb32da8556018e
+- "Fiat Panda 1984" by Bratva02 — CC BY 4.0 — https://sketchfab.com/3d-models/fiat-panda-1984-72669ecac7564a389f2c7714a16f71fb
+- "Good Old Niva" by Ivaskiv Grigory — CC BY 4.0 — https://sketchfab.com/3d-models/good-old-niva-93fc33be25e34b44b205c5b962d66e61
+- "Lada 2107" by Aslan — CC BY 4.0 — https://sketchfab.com/3d-models/lada-2107-55bd23c141284e758e4eacc01df14037
+- "Renault 4" by yugengen — CC BY 4.0 — https://sketchfab.com/3d-models/renault-4-c95d4f255cb84fbe8db78eaa390c2bb0
+- "Audi 80 III" by Nieve5677 — CC BY 4.0 — https://sketchfab.com/3d-models/audi-80-iii-59c2a1dbf9384937948fc9227c9cf79b
+- "Audi 100 C4" by Nieve5677 — CC BY 4.0 — https://sketchfab.com/3d-models/audi-100-c4-70d9ad6d4de64659bc827075df7affb5
+- "Mercedes Benz 300d w123" by lazercar — CC BY 4.0 — https://sketchfab.com/3d-models/mercedes-benz-300d-w123-8ba814a14e2e41dab69f127bdbf222d8
+- "Tractor" by le0tard — CC BY 4.0 — https://sketchfab.com/3d-models/tractor-278fc1e0516c401eba358d3aa2e55635 (used as "Traktor IMT 533")
+- "Old tractor - Ferguson TE20" by Fredrik Johansen — CC BY 4.0 — https://sketchfab.com/3d-models/old-tractor-ferguson-te20-604cb70b362846ba8a3e835bff65ae7b

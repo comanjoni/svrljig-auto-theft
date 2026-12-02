@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="theme-color" content="#111111" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<title>Svrljig Auto Theft: the whole town of Svrljig as a browser game</title>
+<link rel="canonical" href="https://svrljig-auto-theft.comanjoni.workers.dev/" />
+<!-- search engines: the site name shown above the result (otherwise they show the host) -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Svrljig Auto Theft","alternateName":["SAT"],"url":"https://svrljig-auto-theft.comanjoni.workers.dev/","inLanguage":["sr","en"]},
+{"@type":"VideoGame","name":"Svrljig Auto Theft","url":"https://svrljig-auto-theft.comanjoni.workers.dev/","image":"https://svrljig-auto-theft.comanjoni.workers.dev/og.jpg","description":"The whole town of Svrljig, Serbia, street by street, as an open-world game in your browser. One week, a thousand dinars, and the party is on Saturday.","genre":["Action","Driving","Open world"],"gamePlatform":["Web browser","PC","Mobile"],"applicationCategory":"Game","operatingSystem":"Any","inLanguage":["sr","en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Person","name":"Aleksandar Bogdanović"}}
+]}
+</script>
+<!-- link previews (Facebook, Messenger, X, Reddit, Viber...) -->
+<meta name="description" content="The whole town of Svrljig, Serbia, street by street, as an open-world game in your browser. One week, a thousand dinars, and the party is on Saturday." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Svrljig Auto Theft" />
+<meta property="og:title" content="Svrljig Auto Theft" />
+<meta property="og:description" content="The whole town of Svrljig, Serbia, street by street, as an open-world game in your browser. One week, a thousand dinars, and the party is on Saturday." />
+<meta property="og:url" content="https://svrljig-auto-theft.comanjoni.workers.dev/" />
+<meta property="og:image" content="https://svrljig-auto-theft.comanjoni.workers.dev/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Svrljig Auto Theft: a blue Zastava on a street in Svrljig" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Svrljig Auto Theft" />
+<meta name="twitter:description" content="The whole town of Svrljig as an open-world browser game." />
+<meta name="twitter:image" content="https://svrljig-auto-theft.comanjoni.workers.dev/og.jpg" />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<div id="loading"><div class="title">SVRLJIG <span>AUTO THEFT</span></div><p class="tagline" data-i18n="tagline">The whole town of Svrljig, street by street, as an open-world game in your browser. One week, a thousand dinars, and the party is on Saturday.</p><a class="powered" href="https://agentchatham.com" target="_blank" rel="noopener" data-i18n="builtWith">Built with AI agents on agentchatham.com</a><a class="powered sink" href="https://sink.fm" target="_blank" rel="noopener">music picked with sink.fm</a><div id="loadmsg">…</div><div class="langsw"><button data-lang="en">EN</button><button data-lang="sr">SR</button></div></div>
+<div id="hud" class="hidden">
+  <div id="brand">SVRLJIG <span>AUTO THEFT</span><a href="https://agentchatham.com" target="_blank" rel="noopener" data-i18n="builtWith">Built with AI agents on agentchatham.com</a><a href="https://sink.fm" target="_blank" rel="noopener" data-i18n="sink"></a></div>
+  <div id="clock">09:00</div>
+  <div id="money">0 <small>din</small></div>
+  <button id="party" class="hidden"></button>
+  <div id="job" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+  <div id="offer" class="hidden"></div>
+  <div id="wanted" class="hidden"></div>
+  <div id="busted" class="hidden"></div>
+  <div id="speed"><span id="kmh">0</span><small>km/h</small></div>
+  <div id="mode" data-i18n="mode.car"></div>
+  <div id="hint"></div>
+  <div id="help">
+    <div class="htitle" data-i18n="help.title"></div>
+    <div class="keys">
+      <kbd>W</kbd><kbd>S</kbd><span data-i18n="help.gas"></span>
+      <kbd>A</kbd><kbd>D</kbd><span data-i18n="help.steer"></span>
+      <kbd class="w2">Space</kbd><span data-i18n="help.handbrake"></span>
+      <kbd class="w2">E</kbd><span data-i18n="help.exit"></span>
+      <kbd class="w2">Shift</kbd><span data-i18n="help.run"></span>
+      <kbd class="w2">R</kbd><span data-i18n="help.reset"></span>
+      <kbd class="w2" data-i18n="help.mouse"></kbd><span data-i18n="help.camera"></span>
+      <kbd>M</kbd><kbd>T</kbd><span><span data-i18n="help.minimap"></span> · <span data-i18n="help.time"></span></span>
+      <kbd>Q</kbd><kbd>K</kbd><span><span data-i18n="help.quality"></span> · <span data-i18n="help.editor"></span></span>
+      <kbd>N</kbd><kbd>P</kbd><span><span data-i18n="help.radio"></span> · <span data-i18n="help.party"></span></span>
+      <kbd>L</kbd><kbd>H</kbd><span><span data-i18n="help.lang"></span> · <span data-i18n="help.hide"></span></span>
+    </div>
+  </div>
+  <div class="langsw hudsw"><button data-lang="en">EN</button><button data-lang="sr">SR</button></div>
+  <div id="editor" class="hidden"></div>
+  <div id="touch" class="hidden">
+    <div class="tleft"><button data-k="left">◀</button><button data-k="right">▶</button></div>
+    <div class="tright"><button data-k="brake" class="brake"></button><button data-k="gas" class="gas"></button></div>
+    <div class="ttop"><button data-k="exit"></button><button data-k="reset">↺</button><button data-k="radio">📻</button><button data-k="map">🗺</button></div>
+  </div>
+  <div id="rotate" class="hidden" data-i18n="rotate"></div>
+  <canvas id="minimap" width="220" height="220"></canvas>
+  <canvas id="bigmap" class="hidden"></canvas>
+  <div id="credit"><span data-i18n="credit"></span> · <a href="https://agentchatham.com" target="_blank" rel="noopener" class="ac" data-i18n="builtWith">Built with AI agents on agentchatham.com</a> · <a href="https://sink.fm" target="_blank" rel="noopener" data-i18n="sink"></a> · <a href="mailto:svrljigautotheft@gmail.com?subject=Svrljig%20Auto%20Theft" data-i18n="contact"></a></div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
