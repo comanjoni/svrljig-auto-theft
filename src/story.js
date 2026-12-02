@@ -141,7 +141,7 @@ export function showEnding({ won, money, charId, about = false }) {
         <h3>${t('cr.cast')}</h3><p>${CHARACTERS.map(c => c.name).join(' · ')}<br><small>${t('cr.asThemselves')}</small></p>
         <h3>${t('cr.code')}</h3><p>${t('cr.codeText')}<br><a href="https://agentchatham.com" target="_blank" rel="noopener" class="ac">agentchatham.com</a></p>
         <h3>${t('cr.tech')}</h3><p>Three.js · Rapier (WASM) · Vite · Cloudflare Workers</p>
-        <h3>${t('cr.data')}</h3><p>© OpenStreetMap contributors (ODbL)<br>Copernicus GLO-30 DEM (© ESA / Airbus, AWS Open Data)<br>${t('cr.imagery')}</p>
+        <h3>${t('cr.data')}</h3><p><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> (ODbL)<br>Copernicus GLO-30 DEM: © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA<br>${t('cr.imagery')}</p>
         <h3>${t('cr.cars')}</h3><p>Tomislav Tomljenović (Yugo 45, Zastava 101) · freeReef (Fiat 500) · Bratva02 (Panda) · Ivaskiv Grigory (Niva) · Aslan (Lada 2107) · yugengen (Renault 4) · Nieve5677 (Audi 80, Audi 100) · lazercar (W123) · le0tard (IMT) · Fredrik Johansen (Ferguson TE20)<br><small>Sketchfab, <a href="cars/CREDITS.txt" target="_blank">CREDITS.txt</a></small></p>
         <h3>${t('cr.people')}</h3><p>Quaternius — Ultimate Modular Men, Animated Women &amp; Men (CC0)<br><small><a href="people/CREDITS.txt" target="_blank">people/CREDITS.txt</a></small></p>
         <h3>${t('cr.music')}</h3><p>${t('cr.sinkText')} <a href="https://sink.fm" target="_blank" rel="noopener" class="ac">sink.fm</a>.</p><ul>${music}</ul><p><small><a href="radio/CREDITS.txt" target="_blank">radio/CREDITS.txt</a></small></p>
